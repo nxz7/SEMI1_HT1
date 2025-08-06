@@ -14,6 +14,6 @@ app.get('/info', (req, res) => {
     });
 });
 
-app.listen(port, () => {
-    console.log(`API1 >> http://localhost:${port}`);
+app.listen(port, '0.0.0.0', () => {
+    console.log(`API1 >> http://0.0.0.0:${port}`);
 });
