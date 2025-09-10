@@ -6,11 +6,11 @@ app.get('/check', (req, res) => {
     res.sendStatus(200);
 });
 
-app.get('/info', (req, res) => {
+app.get('/get-data', (req, res) => {
     res.json({
         Instancia: "Maquina 1 - API1",
         Curso: "Seminario de sistemas 1 A",
-        Grupo: "Grupo3"
+        Grupo: "Grupo3 - HT2"
     });
 });
 

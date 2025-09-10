@@ -9,12 +9,12 @@ def check():
     print("ok")
     return '', 200
 
-@app.route('/info')
+@app.route('/get-data')
 def info():
     data = OrderedDict()
     data["Instancia"] = "Maquina 2 - API2"
     data["Curso"] = "Seminario de sistemas 1 A"
-    data["Grupo"] = "Grupo3"
+    data["Grupo"] = "Grupo3 - HT2"
     
     response_json = json.dumps(data, sort_keys=False, indent=2) 
     return Response(response_json, mimetype='application/json')
