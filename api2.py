@@ -1,8 +1,10 @@
 from flask import Flask, jsonify, Response
-
+from flask_cors import CORS
 import json
 from collections import OrderedDict
+
 app = Flask(__name__)
+CORS(app)
 
 @app.route('/check')
 def check():
